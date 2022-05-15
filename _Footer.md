@@ -1,4 +1,4 @@
-# Team Mentor : Vijay Rayar
+# Team Mentor : Vijay Rayar sir
 |Sl,no.|Name of Member|Add|Hobbies|Photo|Branch|
 |------|--------------|---|-------|-----|------|
 |01.|Chidambar U Patil|#261 patil galli Handigud,Belgaum|Playing Cricket|![](https://github.com/chidupatil/Chidu/blob/main/WhatsApp%20Image%202022-05-15%20at%205.14.05%20PM.jpeg?raw=true)|E & C|
